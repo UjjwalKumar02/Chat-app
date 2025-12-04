@@ -29,44 +29,7 @@ wss.on("connection", (socket) => {
     }
   });
 
-  // can join only one room and getting out of room closes the msg connection
-
   socket.on("close", (e) => {
     database.filter((db) => socket !== db.socket);
   });
 });
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-// interface JoinDb {
-//   type: string;
-//   payload: {
-//     roomId: string
-//   }
-// }
-
-// interface ChatDb {
-//   type: string;
-//   payload: {
-//     message: string,
-//     roomId: string,
-//   }
-// }
