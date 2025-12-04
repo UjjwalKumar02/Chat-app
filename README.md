@@ -1,2 +1,2 @@
 # Chat app
-![Image](frontend/public/app_screenshot.png)
+![Image](frontend/public/app.png)
